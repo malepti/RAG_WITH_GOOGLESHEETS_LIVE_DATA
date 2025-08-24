@@ -1,0 +1,15 @@
+# Ignore virtual environments
+venv/
+env/
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+
+# Ignore Jupyter stuff
+.ipynb_checkpoints/
